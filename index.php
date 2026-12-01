@@ -27,15 +27,15 @@
 
 <body class="d-flex flex-column">
 
-  <!-- <div class="holiday">
+  <div class="holiday">
     <div class="container py-3 text-center">
       <h5 class="mb-0">
-        <i class="fas fa-holly-berry mr-3"></i>
-        Applied Biophyics will be closed for the holidays December 20th at 12PM and will reopen on January 2, 2025
-        <i class="fas fa-holly-berry ml-3"></i>
+        <i class="fas fa-holly-berry mr-2"></i>
+        Applied Biophysics will be closed December 23rd, 24th, 25th, 31st and January 1st for the Holidays
+        <i class="fas fa-holly-berry ml-2"></i>
       </h5>
     </div>
-  </div> -->
+  </div>
 
   <!-- <div class="anniversary">
     <div class="container py-3 text-center">
@@ -45,13 +45,13 @@
     </div>
   </div> -->
 
-  <div class="thanksgiving">
+  <!-- <div class="thanksgiving">
     <div class="container py-3 text-center">
       <h5 class="mb-0">
         Applied Biophysics will be closed November 26th & 27th for the Thanksgiving Holiday
       </h5>
     </div>
-  </div>
+  </div> -->
 
   <!-- <div class="holiday">
     <div class="container py-3 text-center">
