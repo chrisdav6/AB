@@ -49,23 +49,23 @@
           What better way to learn more about the power of ECIS than joining us at scientific events around the world!
         </p>
 
-        <p>Below are a list of upcoming shows that Applied BioPhysics will attend in 2022:</p>
+        <p>Below are a list of upcoming shows that Applied BioPhysics will attend in 2027:</p>
       </div>
 
-      <h5 class="mt-3 no-shows">No tradeshows currently scheduled. Please check back soon.</h5>
+      <!-- <h5 class="mt-3 no-shows">No tradeshows currently scheduled. Please check back soon.</h5> -->
 
-      <!-- <div class="tradeshow mb-5">
-        <h4 class="date">February 3-7, 2024</h4>
+      <div class="tradeshow mb-5">
+        <h4 class="date">January 30 - February 3, 2027</h4>
         <div class="row">
           <div class="col-lg-4">
-            <img class="img-fluid mb-3 mb-lg-0" src="public/img/slasMeeting2024.png" alt="SLAS Banner">
+            <img class="img-fluid mb-3 mb-lg-0" src="public/img/slasMeeting2027.png" alt="SLAS Banner">
           </div>
           <div class="col-lg-8">
-            <a href="https://www.slas.org/events-calendar/slas2024-international-conference-and-exhibition" class="tradeshow-link" target="_blank">SLAS 2024 International Conference and Exhibition - Boston, MA</a>
-            <p class="mb-0 mt-2">Join the global life sciences and technology community for scientific sessions in nine tracks delivered by a diverse group of scientists, academic researchers and industry professionals from around the world. </p>
+            <a href="https://www.slas.org/events-calendar/slas2027-international-conference-exhibition" class="tradeshow-link" target="_blank">SLAS2027 International Conference & Exhibition - San Diego, CA</a>
+            <p class="mb-0 mt-2">The SLAS 2027 International Conference and Exhibition is where the year in life sciences begins! Experience breakthrough science, hands-on innovation and high-impact connections that turn early insights into real momentum.</p>
           </div>
         </div>
-      </div> -->
+      </div>
 
       <!-- <div class="tradeshow mb-5">
         <h4 class="date">April 14-19, 2023</h4>
