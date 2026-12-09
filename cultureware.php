@@ -208,14 +208,14 @@
               <td>50-100</td>
               <td>600</td>
             </tr>
-            <tr class="even">
+            <!-- <tr class="even">
               <th scope="row"><a class="arrayLink" href="#8W1CXE">8W1CXE PET or PC</a></th>
               <td>1</td>
               <td>0.049</td>
               <td>50-100</td>
               <td>600</td>
-            </tr>
-            <tr class="odd">
+            </tr> -->
+            <tr class="even">
               <th scope="row"><a class="arrayLink" href="#8W2LE">8W2LE PET or PC</a></th>
               <td>2</td>
               <td>0.20</td>
@@ -637,10 +637,8 @@
         </ul>
       </div><!-- /array -->
 
-      <hr>
-
       <!-- 8W1CXE PET or PC -->
-      <div id="8W1CXE" class="array">
+      <!-- <div id="8W1CXE" class="array">
         <h4>8W1CXE PET or PC</h4>
         <div class="row">
           <div class="col-md-8 mr-auto">
@@ -663,7 +661,8 @@
         <ul class="list-unstyled">
           <li>- Cell Chemotaxis</li>
         </ul>
-      </div><!-- /array -->
+      </div> -->
+      <!-- /array -->
 
       <hr>
 
@@ -687,8 +686,6 @@
           <li>- Correlated Microscopy and ECIS Experiments</li>
         </ul>
       </div><!-- /array -->
-
-      <hr>
 
       <!-- 8Wµ1E+ PET or PC -->
       <!-- <div id="8WU1EPlus" class="array">
